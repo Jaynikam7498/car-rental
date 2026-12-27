@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css"><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script><script src="config.js"></script>
+<title>SELF-DRIVE RENTAL AMRAVATI</title>
+<header><img class="logo" src="logo.jpg" alt="Logo"><h1>SELF-DRIVE RENTAL AMRAVATI</h1><p>Your Journey, Your Freedom!</p>
+<a class="btn" href="#book">Book Your Car</a></header>
+<main><p>Welcome. Rent a car in Amravati and drive it yourself.</p>
+<h2>Available Cars</h2><div id="cars" class="grid">Loading…</div>
+<h2>How It Works</h2><ol><li>Choose a car and time.</li><li>Pay the advance and send the UTR.</li><li>We verify and confirm.</li><li>Show your original driving licence and ID at pickup.</li></ol>
+<h2>Why Choose Us</h2><p>Flexible 5, 12, 24 hour or multi-day bookings, a clear payment breakdown and direct support from the owner.</p>
+<h2 id="book">Book Your Car</h2>
+<form id="f">
+<select name="car_id" id="car" required></select>
+<input name="name" placeholder="Full name" required>
+<input name="mobile" type="tel" pattern="[6-9][0-9]{9}" placeholder="Mobile number (10 digits)" required>
+<input name="whatsapp" type="tel" pattern="[6-9][0-9]{9}" placeholder="WhatsApp number" required>
+<textarea name="address" placeholder="Full address" required></textarea>
+<label>Pickup date<input name="date" type="date" required></label><label>Pickup time<input name="time" type="time" required></label>
+<select id="d"><option value="5">5 Hours</option><option value="12">12 Hours</option><option value="24">24 Hours</option><option value="0">Custom Days</option></select>
+<input id="days" type="number" min="2" max="90" value="2" hidden aria-label="Number of days">
+<select name="deposit" id="dep"><option value="bike">2-Wheeler security deposit</option><option value="cash">Cash / online security deposit</option></select>
+<div id="bike"><input name="bike_no" placeholder="2-wheeler registration number"><input name="bike_model" placeholder="Vehicle model"><input name="bike_owner" placeholder="Owner name and contact"><p>RC and ownership are checked at pickup, with a written deposit agreement.</p></div>
+<label>Driving licence (optional upload; original is checked at pickup)<input id="lic" type="file" accept="image/*,.pdf"></label>
+<p>Do not upload Aadhaar. Identity is verified at pickup.</p>
+<div class="card" id="sum"></div>
+<h2>नियम और शर्तें</h2><div id="terms"></div>
+<label class="card" style="display:block"><input type="checkbox" required>I agree to the Privacy and Cancellation Policy and to WhatsApp messages about this booking.</label>
+<button>Reserve and continue to payment</button></form>
+<section id="pay" hidden class="card"></section>
+<h2>Policies</h2><p>Privacy: your details are used only for your booking and deleted after the retention period. Payment records are kept as the law requires.</p><p id="policy"></p>
+<h2>Customer Support</h2><a class="btn" id="wa">WhatsApp us</a><a class="btn alt" id="call">Call us</a></main>
+<script src="app.js"></script>

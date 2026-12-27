@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css"><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script><script src="config.js"></script>
+<title>Owner dashboard</title>
+<main><h1>Owner dashboard</h1>
+<form id="login"><input id="em" type="email" placeholder="Email" required><input id="pw" type="password" placeholder="Password" required><button>Log in</button><button type="button" class="alt" id="forgot">Forgot password</button></form>
+<div id="app" hidden><div class="grid" id="stats"></div>
+<input id="q" placeholder="Search name or mobile"><select id="range"><option value="0">All records</option><option value="1">Today</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option></select>
+<button id="csv" class="alt">Download CSV (opens in Excel)</button><div id="list"></div>
+<h2>Cars</h2><div id="cars"></div><button id="addcar">Add car</button>
+<h2>Settings</h2><form id="set"></form><label>Upload PhonePe QR<input type="file" id="qr" accept="image/*"></label><button id="out" class="red">Log out</button></div></main>
+<script src="admin.js"></script>
